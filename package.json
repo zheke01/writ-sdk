@@ -1,0 +1,37 @@
+{
+  "name": "writ",
+  "version": "0.1.0",
+  "description": "Signed mandates for AI agents: the service being called enforces what the agent may do, not the model.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    "import": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "examples",
+    "README.md",
+    "SECURITY.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "Apache-2.0",
+  "scripts": {
+    "test": "node --test",
+    "playground": "node playground/serve.js",
+    "example:api": "node examples/protect-your-api.js",
+    "example:agent": "node examples/agent-client.js"
+  },
+  "keywords": [
+    "ai-agents",
+    "authorization",
+    "ed25519",
+    "mandate",
+    "receipts"
+  ],
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.16.0"
+  }
+}
